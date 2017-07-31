@@ -2,9 +2,9 @@ All features of this library are explaining here.
 
 List of contents:
 
-- [Parsing](Parsing.md)
-- [Writing](Writing.md)
-- [Formatting](Formatting.md)
-- [Serializing](Serializing.md)
-- [Deserializing](Deserializing.md)
-- [Analysing](Analysing.md)
+- [Parsing](Parsing)
+- [Writing](Writing)
+- [Formatting](Formatting)
+- [Serializing](Serializing)
+- [Deserializing](Deserializing)
+- [Analysing](Analysing)

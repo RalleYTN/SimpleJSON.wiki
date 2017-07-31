@@ -8,3 +8,19 @@ Its `parse` method will return an instance of either `JSONObject`, `JSONArray`, 
 You just have to check what it really is with `instanceof` and then cast it.
 
 If invalid JSON is thrown into the `JSONParser`, it will throw a `JSONParseException`.
+
+## Examples
+```java
+try {
+
+	JSONObject object = new JSONObject(myJSONData);
+	// or
+	JSONObject object = (JSONObject)new JSONParser().parse(myJSONData);
+	
+	// works the same for JSONArray
+
+} catch(JSONParseException exception) {
+
+	exception.printStackTrace();
+}
+```
