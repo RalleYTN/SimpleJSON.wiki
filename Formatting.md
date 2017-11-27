@@ -7,7 +7,7 @@ Original:
 ```
 
 Formatted:
-```
+```json
 {
 	"first_name":"John",
 	"last_name":"Doe"

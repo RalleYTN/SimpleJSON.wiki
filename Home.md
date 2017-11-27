@@ -1,10 +1,7 @@
-All features of this library are explaining here.
+All features of this library are explained here.
 
 List of contents:
 
 - [Parsing](Parsing)
-- [Writing](Writing)
 - [Formatting](Formatting)
-- [Serializing](Serializing)
-- [Deserializing](Deserializing)
-- [Analysing](Analysing)
+- [Serialization](Serialization)
